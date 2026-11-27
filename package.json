@@ -23,14 +23,14 @@
   },
   "homepage": "https://github.com/ShirasawaSama/CefDetector#readme",
   "devDependencies": {
-    "eslint": "^8.28.0",
-    "eslint-config-standard": "^17.0.0",
-    "eslint-plugin-import": "^2.26.0",
-    "eslint-plugin-n": "^15.5.1",
-    "eslint-plugin-promise": "^6.1.1"
+    "eslint": "latest",
+    "eslint-config-standard": "latest",
+    "eslint-plugin-import": "latest",
+    "eslint-plugin-n": "latest",
+    "eslint-plugin-promise": "latest"
   },
   "dependencies": {
-    "electron": "^24.0.0",
-    "jszip": "^3.10.1"
+    "electron": "latest",
+    "jszip": "latest"
   }
 }
